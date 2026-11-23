@@ -16,3 +16,6 @@
 [submodule "ummu-js-auth"]
 	path = ummu-js-auth
 	url = https://github.com/AgungDev/ummu-js-auth.git
+[submodule "ummu-profile-service"]
+	path = ummu-profile-service
+	url = https://github.com/AgungDev/ummu-profile-service.git
