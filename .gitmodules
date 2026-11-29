@@ -7,6 +7,9 @@
 [submodule "siak-legacy-api"]
 	path = siak-legacy-api
 	url = https://github.com/AgungDev/Siak-Legacy-API.git
+[submodule "siak-ummu-2017"]
+	path = siak-ummu-2017
+	url = https://github.com/AgungDev/siak-ummu-2017.git
 [submodule "ummu-akademik-frontend"]
 	path = ummu-akademik-frontend
 	url = https://github.com/AgungDev/ummu-akademik-frontend.git
